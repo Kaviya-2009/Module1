@@ -1,4 +1,4 @@
-## Kaviya K (26017250)
+## KAVIYA K (26017250)
 
 # 1. Conditional Statements in Python: Even or Odd Checker
 
